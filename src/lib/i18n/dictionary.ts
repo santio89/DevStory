@@ -10,7 +10,6 @@ const en = {
     shareTagline: "a story from the invisible hours",
   },
   hero: {
-    badge: "Git, narrated.",
     titleFirst: "Your Code.",
     titleSecond: "Your Story.",
     subtitle:
@@ -239,7 +238,6 @@ const es: Messages = {
     shareTagline: "una historia de las horas invisibles",
   },
   hero: {
-    badge: "Git, narrado.",
     titleFirst: "Tu Código.",
     titleSecond: "Tu Historia.",
     subtitle:

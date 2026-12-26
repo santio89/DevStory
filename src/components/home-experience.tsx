@@ -63,13 +63,6 @@ function HomeWithUsername({
 
         <div className="relative z-10 mx-auto flex min-h-0 w-full max-w-5xl flex-1 flex-col px-4 sm:px-6">
           <div className="pointer-events-none flex min-h-0 flex-1 flex-col items-center justify-center pt-14 text-center sm:pt-16">
-            <FadeIn variant="hero">
-              <span className="inline-flex items-center gap-2 rounded-none border-2 border-foreground bg-white px-3 py-1 font-mono text-xs font-bold tracking-[0.2em] text-black uppercase shadow-hard-sm dark:bg-black dark:text-white">
-                <span className="inline-block size-2 animate-[blink-dot_1.6s_ease-in-out_infinite] rounded-none bg-bauhaus-cyan" />
-                {hero.badge}
-              </span>
-            </FadeIn>
-
             <HeroTitle first={hero.titleFirst} second={hero.titleSecond} />
 
             <FadeIn variant="hero" delay={0.12}>
@@ -180,13 +173,6 @@ export function HomeExperience({
 
       <div className="relative z-10 mx-auto flex min-h-0 w-full max-w-5xl flex-1 flex-col px-4 sm:px-6">
         <div className="pointer-events-none flex min-h-0 flex-1 flex-col items-center justify-center pt-14 text-center sm:pt-16">
-          <FadeIn variant="hero">
-            <span className="inline-flex items-center gap-2 rounded-none border-2 border-foreground bg-white px-3 py-1 font-mono text-xs font-bold tracking-[0.2em] text-black uppercase shadow-hard-sm dark:bg-black dark:text-white">
-              <span className="inline-block size-2 animate-[blink-dot_1.6s_ease-in-out_infinite] rounded-none bg-bauhaus-cyan" />
-              {hero.badge}
-            </span>
-          </FadeIn>
-
           <HeroTitle first={hero.titleFirst} second={hero.titleSecond} />
 
           <FadeIn variant="hero" delay={0.12}>

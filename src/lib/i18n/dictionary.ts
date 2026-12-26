@@ -42,7 +42,7 @@ const en = {
     "the invisible hours are the whole story",
   ],
   footer: {
-    tagline: "commits are letters, repos are chapters",
+    tagline: "git, narrated",
   },
   preview: {
     section: "the brain",
@@ -270,7 +270,7 @@ const es: Messages = {
     "las horas invisibles son toda la historia",
   ],
   footer: {
-    tagline: "los commits son letras, los repos son capítulos",
+    tagline: "git, narrado",
   },
   preview: {
     section: "el cerebro",

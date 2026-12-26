@@ -24,6 +24,9 @@ describe("locale switch (en <-> es language toggle)", () => {
     expect(isLocale("fr")).toBe(false);
     expect(isLocale(undefined)).toBe(false);
     expect(isLocale("EN" as Locale)).toBe(false);
+
+    expect(flatLookup(dictionary.en, "footer.tagline")).toBe("git, narrated");
+    expect(flatLookup(dictionary.es, "footer.tagline")).toBe("git, narrado");
   });
 });
 
